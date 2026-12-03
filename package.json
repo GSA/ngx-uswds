@@ -69,7 +69,7 @@
     "@storybook/addon-a11y": "10.6.8",
     "@storybook/addon-docs": "10.6.8",
     "@storybook/addon-links": "10.6.8",
-    "@storybook/angular": "10.6.8",
+    "@storybook/angular": "11.0.2",
     "@storybook/react": "10.6.8",
     "@types/node": "^26.6.6",
     "@types/react": "19.3.0",
